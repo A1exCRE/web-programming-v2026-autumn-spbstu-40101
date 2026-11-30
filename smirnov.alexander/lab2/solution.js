@@ -3,7 +3,7 @@ export function toBinary(num) {
     throw new RangeError('Нужно неотрицательное целое число.');
   }
 
-  if (num == 0) {
+  if (num === 0) {
     return '0';
   }
 
